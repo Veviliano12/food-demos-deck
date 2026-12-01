@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN" data-atlas-top-inset="content">
+<head>
+  <script src="./assets/atlas-data.js" defer></script>
+
+  <meta charset="UTF-8"/>
+  <meta name="color-scheme" content="only light"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+  <meta name="theme-color" content="#f4f5f5"/>
+  <title>美食地图</title>
+  <style>
+    :root{color-scheme:light;color-scheme:only light}
+    html,body{margin:0;min-height:100%;background:#eef1f0}
+    html{color:#282827;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}
+    .atlas-boot{box-sizing:border-box;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+    .atlas-boot-card{box-sizing:border-box;width:100%;max-width:420px;padding:32px 24px;border-radius:28px;background:#fff;text-align:center;line-height:1.7}
+    .atlas-boot-card svg{display:block;margin:0 auto;width:64px;height:64px;color:#788a89}
+    .atlas-boot-card h1{margin:20px 0 12px;font-size:23px;line-height:1.4}
+    .atlas-boot-card p{margin:10px 0;font-size:15px;color:#626b70}
+    .atlas-boot-card details{margin-top:24px;text-align:left;font-size:14px;color:#626b70}
+    .atlas-boot-card summary{cursor:pointer;color:#344b55;padding:8px 0}
+    .atlas-boot-card summary:focus-visible{outline:2px solid #344b55;outline-offset:4px}
+    .atlas-boot-card li{margin:8px 0}
+  </style>
+  <!-- demo: real-data preview host (copied from ddb-lab/_local/previews/food-atlas-20261105-real) -->
+  <link rel="stylesheet" href="./preview-host/leaflet.css">
+  <script src="./preview-host/leaflet.js"></script>
+  <link rel="stylesheet" href="./preview-host/maplibre-gl.css">
+  <script src="./preview-host/maplibre-gl.js"></script>
+  <script src="./preview-host/leaflet-maplibre-gl.js"></script>
+  <script src="./preview-host/real-data.js"></script>
+  <script src="./preview-host/host-adapter.js"></script>
+  <script type="module" crossorigin src="./assets/index-B_vhlWPR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BCvXkhgk.css">
+</head>
+<body>
+  <!-- Normal startup is rendered exclusively by the App component. -->
+  <div id="root">
+    <noscript>
+    <main class="atlas-boot" aria-label="个人美食地图启动提示">
+      <section class="atlas-boot-card">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 17 24 11 40 17 56 11v36l-16 6-16-6-16 6V17Z"/><path d="M24 11v36m16-30v36"/></svg>
+        <h1>当前未启用页面脚本</h1>
+        <p>请启用页面脚本后重新打开美食地图。</p>
+        <details>
+          <summary>如何打开美食地图</summary>
+          <ul>
+            <li>手机上：请从支持美食地图的应用内打开。</li>
+            <li>电脑上：请通过网页预览服务访问，不要直接双击本地文件。</li>
+            <li>网页预览未接入应用服务时，只能显示未连接提示；完整功能需在应用内使用。</li>
+            <li>若打开方式正确，请检查应用资源是否完整、是否允许页面运行脚本。</li>
+          </ul>
+        </details>
+      </section>
+    </main>
+    </noscript>
+  </div>
+</body>
+</html>

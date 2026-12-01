@@ -1,0 +1,60 @@
+{
+  "collected": {
+    "深圳": [
+      {
+        "shopId": "amap:B02F391N02",
+        "shopName": "鼎泰丰(万象城店)",
+        "source": "memory",
+        "contentSource": "公开商户资料展示",
+        "shopAddress": "宝安南路1881号万象城一期5层568号铺",
+        "isCheckedIn": false,
+        "shopType": "淮扬菜",
+        "shopImage": "preview-host/merchant-photos/B02F391N02-photo-2.jpg",
+        "location": {
+          "lng": 114.111373,
+          "lat": 22.539344,
+          "coordinateSystem": "GCJ-02"
+        },
+        "merchantEvidence": {
+          "provider": "高德地图",
+          "providerPlaceId": "B02F391N02",
+          "url": "https://www.amap.com/place/B02F391N02",
+          "retrievedAt": "2026-11-06T03:18:57.826772+00:00"
+        },
+        "rating": 4.6,
+        "avgPrice": 130.0,
+        "openingHours": "10:00-22:00"
+      },
+      {
+        "shopId": "amap:B0FFJGB4CQ",
+        "shopName": "陶陶居(海岸城店)",
+        "source": "memory",
+        "contentSource": "公开商户资料展示",
+        "shopAddress": "文心五路海岸城购物中心五楼自编",
+        "isCheckedIn": false,
+        "shopType": "粤菜",
+        "shopImage": "preview-host/merchant-photos/B0FFJGB4CQ-photo-1.jpg",
+        "location": {
+          "lng": 113.935379,
+          "lat": 22.517532,
+          "coordinateSystem": "GCJ-02"
+        },
+        "merchantEvidence": {
+          "provider": "高德地图",
+          "providerPlaceId": "B0FFJGB4CQ",
+          "url": "https://www.amap.com/place/B0FFJGB4CQ",
+          "retrievedAt": "2026-11-06T03:19:07.419652+00:00"
+        },
+        "rating": 4.6,
+        "avgPrice": 110.0,
+        "openingHours": "10:00-16:30 17:00-21:30"
+      }
+    ]
+  },
+  "checkIns": [],
+  "displayContext": {
+    "welcomeMessage": {
+      "text": "欢迎回来，一起打开你的美食地图。"
+    }
+  }
+}

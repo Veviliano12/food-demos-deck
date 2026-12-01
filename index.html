@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>吃之前，玩一下；吃过了，留一张 · 美食盲盒 × 美食地图</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="deck.css" />
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage" aria-live="polite"></div>
+  </div>
+  <nav id="chrome" aria-label="演示导航">
+    <div class="chrome-left"><span class="brand-dot"></span><span id="chrome-title">美食盲盒 × 美食地图 · 体验设计</span></div>
+    <div class="chrome-right">
+      <span class="keys"><kbd>←</kbd><kbd>→</kbd> 翻页　<kbd>↓</kbd><kbd>空格</kbd> 下一步　<kbd>Esc</kbd> 目录</span>
+      <ol id="dots"></ol>
+      <button id="btn-index" class="chrome-btn" title="目录（Esc）">目录</button>
+      <button id="btn-full" class="chrome-btn" title="全屏（F）">全屏</button>
+    </div>
+  </nav>
+  <div id="index-overlay" hidden>
+    <div class="index-inner">
+      <p class="index-kicker">目录</p>
+      <ol id="index-list"></ol>
+    </div>
+  </div>
+  <script type="module" src="deck.js"></script>
+</body>
+</html>

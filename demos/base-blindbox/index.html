@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN" data-bb-top-inset="content">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="only light" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f5f1" />
+    <title>美食盲盒</title>
+    <style>
+      /* The native title bar already consumes the top inset. Use viewport mode only for an edge-to-edge host. */
+      :root{--bb-safe-top:env(safe-area-inset-top,0px)}
+      :root[data-bb-top-inset="content"]{--bb-safe-top:0px}
+      html{color-scheme:only light;background:#f5f5f1}body{margin:0}body[data-app-boot]{background:var(--boot-paper,#f5f5f1)!important}
+      /* Loading resolves into staggered content, never a moving page. */
+      /* The card's own entrance is delayed 450ms: a fast boot removes it before
+         it ever paints (U12), a slow boot lets it fade in and do its job. Keep
+         in sync with CARD_IN_DELAY_MS in startup.js. */
+      .boot-card{box-sizing:border-box;position:fixed;inset:0;z-index:60;display:grid;place-content:center;justify-items:center;padding:32px;color:#62615c;background:#f5f5f1;font:14px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;text-align:center;opacity:0;animation:boot-card-in .22s ease-out .45s forwards}
+      @keyframes boot-card-in{from{opacity:0}to{opacity:1}}
+      body[data-app-boot]:not([data-boot-enter]) :is(.parcel-stage,.home-world-heading,.taste-summary,.actions,.co-creation){opacity:0}
+      body[data-app-boot] .actions{transition:none}
+      .boot-scene{position:relative;isolation:isolate;margin-bottom:26px}
+      .boot-bag{transform-origin:50% 100%;animation:boot-hop 1.9s ease-in-out infinite}
+      /* The shadow sits under the box's base (y 61 of 72), behind it, so the box
+         stands on it; the hop stays small enough that the two read as one. */
+      .boot-shadow{position:absolute;z-index:-1;left:22%;bottom:6px;width:56%;height:8px;border-radius:50%;background:#7774;filter:blur(3px);animation:boot-ground 1.9s ease-in-out infinite}
+      @keyframes boot-hop{0%,70%,100%{transform:none}14%{transform:scale(1.04,.96)}38%{transform:translateY(-9px) rotate(-3deg)}54%{transform:scale(1.06,.94)}}
+      @keyframes boot-ground{0%,70%,100%{transform:scaleX(1);opacity:.6}38%{transform:scaleX(.65);opacity:.25}54%{transform:scaleX(1.05);opacity:.7}}
+      .boot-msg{margin:0;font-size:15px;letter-spacing:.14em;color:#4a5049}
+      .boot-msg small{display:block;margin-top:10px;font-size:12px;letter-spacing:.08em;color:#72786e}
+      .boot-msg small:empty{display:none}
+      .boot-retry{margin-top:22px;padding:9px 24px;border:1px solid currentColor;border-radius:24px;background:transparent;color:inherit;font:inherit;justify-self:center}
+      @media(prefers-reduced-motion:reduce){.boot-card{opacity:1;animation:none}.boot-bag,.boot-shadow{animation:none}}
+      .boot-card [hidden]{display:none}
+    </style>
+    <script type="module" crossorigin src="./assets/index-C1HF_fZz.js"></script>
+  </head>
+  <body data-app-boot="loading">
+    <div id="root" inert aria-hidden="true"></div>
+    <main class="boot-card" role="status" aria-live="polite"><div class="boot-scene"><svg class="boot-bag" width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true"><path d="M14 25 36 15 58 25 36 36Z" fill="#e8c894"/><path d="M14 25 36 36V61L14 50Z" fill="#c8a575"/><path d="M36 36 58 25V50L36 61Z" fill="#e0bc83"/><path d="m24 20 23 11v9l-6 3v-9L18 23Z" fill="#faf0d9"/><path d="m36 15 22 10v25L36 61 14 50V25Z" stroke="#775e3d" stroke-width="1.2" stroke-linejoin="round"/><path d="M43 44c0-3 6-5 6-1 0 2-3 3-3 5" stroke="#705632" stroke-width="2" stroke-linecap="round"/><circle cx="46" cy="52" r="1" fill="#705632"/></svg><span class="boot-shadow" aria-hidden="true"></span></div><p class="boot-msg"><span data-boot-message>正在准备美食…</span><small data-boot-detail></small></p><button class="boot-retry" data-boot-retry type="button" hidden>重新加载</button></main>
+    <script src="./startup.js"></script>
+    <script src="./host-bootstrap.js"></script><script src="./bridges/sample-photos.js"></script><script src="./bridges/preview-food.js"></script>
+  </body>
+</html>
